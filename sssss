@@ -1,0 +1,17 @@
+-- Settings
+
+_G.TargetBrainrots = {
+    "La Vacca Saturno Saturnita", "Torrtuginni Dragonfrutini",
+    "Los Tralaleritos", "Las Tralaleritas", "Las Vaquitas Saturnitas",
+    "Graipuss Medussi", "Pot Hotspot", "La Grande Combinasion",
+    "Nuclearo Dinossauro", "Garama and Madundung",
+    "Chicleteira Bicicleteira", "Chimpanzini Spiderini", "Secret Lucky Block", "Agarrini Ia Palini", "Los Combinasionas", 
+    "Dragon Cannelloni", "Los Orcalitos", "Karkerkar Kurkur", "Los Hotspotsitos", "Esok Sekolah"
+}
+
+_G.PingSoundId = "rbxassetid://17208361335"  -- Customize if you want idc >:c
+_G.LoadSuperSpeed = true   -- Just a simple fly script, You will get kicked after 20 sec so use quickly)
+_G.PingSound = true  -- Set to false if you dont want pinging 
+
+-- Load the main brainrot finder script
+loadstring(game:HttpGet("https://raw.githubusercontent.com/GlyphsCaveOfTeasure/BrainrotFinder/refs/heads/main/SecretFinder"))()
